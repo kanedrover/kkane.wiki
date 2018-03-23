@@ -7,4 +7,4 @@ Steps to improve the workplace safety --
 5.	Investigate the incidents – even though there is not any serious injury caused by an incident still you must investigate it, in order to avoid recurrence of a bad situation. 
 6.	Keep proper records – you should keep records of the inspections, training, first aid treatments, investigations etc that you carry out in your organization. This must include feedback forms and checklists too. 
 7.	Make safety your priority – You must not run for safety measures after an incident has occurred. It should be a part of your daily work and it must be on your top priority. If you want to be a successful business then along with customer satisfaction you must stay out from controversies emerging from accidents and also must keep employee safety on your priority. If you are committed to the health and safety of your employees then you are protecting your own resources. 
-For more information about health and safety at workplace do visit http://rwlssafety.com/.
+For more information about health and safety at workplace.
